@@ -1,0 +1,80 @@
+.jarvis-brain {
+  background: rgba(10, 15, 25, 0.9);
+  border: 2px solid #00ffff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #00ffff88;
+  color: #dffaff;
+  padding: 20px;
+  width: 600px;
+  max-height: 400px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+  font-family: "Orbitron", sans-serif;
+  animation: brainGlow 4s infinite alternate;
+}
+
+@keyframes brainGlow {
+  from { box-shadow: 0 0 10px #00ffff44; }
+  to { box-shadow: 0 0 25px #00ffffcc; }
+}
+
+.brain-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.voice-pulse {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: cyan;
+  animation: pulse 1s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.5); opacity: 0.3; }
+}
+
+.message-feed {
+  margin-top: 10px;
+}
+
+.message {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-left: 3px solid #00ffffaa;
+  background: rgba(0, 30, 50, 0.4);
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease;
+}
+
+.message.user {
+  border-left-color: #ff00ff;
+}
+
+.message-text {
+  color: #dffaff;
+  line-height: 1.5;
+  font-size: 0.95em;
+}
+
+.expand-btn {
+  background: none;
+  color: cyan;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9em;
+  text-decoration: underline;
+}
+
+.task-queue h3 {
+  color: #00ffff;
+  margin-bottom: 5px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

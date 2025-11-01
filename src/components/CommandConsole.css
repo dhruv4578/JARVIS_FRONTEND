@@ -1,0 +1,57 @@
+/* ensure console visible and shows listening state */
+.command-console {
+  width: 28%;
+  height: 78vh;
+  background: rgba(6,10,20,0.7);
+  border: 1px solid rgba(0,255,255,0.12);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #dffaff;
+  z-index: 6;
+  backdrop-filter: blur(6px);
+}
+
+.command-console .console-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.command-console .chat-window {
+  flex: 1;
+  overflow-y: auto;
+  margin: 12px 0;
+}
+
+.command-console .console-footer {
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.mic-btn {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg,#00e0ff,#0077ff);
+  color:white;
+  cursor:pointer;
+}
+
+.mic-btn.active {
+  box-shadow: 0 0 20px #00eaff, 0 0 40px rgba(0,170,255,0.3);
+}
+
+.hotword-indicator {
+  font-size: 12px;
+  color: #7af0ff;
+}
+
+.listen-indicator {
+  color: #ff6b6b;
+  font-weight: 700;
+  margin-left:8px;
+}

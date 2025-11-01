@@ -1,0 +1,49 @@
+.command-panel {
+  width: 280px;
+  background: rgba(0, 20, 40, 0.6);
+  border-right: 2px solid rgba(0, 255, 255, 0.3);
+  box-shadow: 0 0 20px #00ffff22;
+  backdrop-filter: blur(15px);
+  padding: 20px;
+  z-index: 2;
+  overflow-y: auto;
+}
+
+.command-title {
+  font-size: 1.2rem;
+  color: #00ffff;
+  text-align: center;
+  margin-bottom: 15px;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+.command-list {
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.command-item {
+  background: rgba(0, 255, 255, 0.1);
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-left: 3px solid #00ffff;
+  border-radius: 6px;
+  color: #b6ffff;
+  font-size: 0.95rem;
+  box-shadow: 0 0 10px #00ffff22;
+}
+
+.empty {
+  color: #888;
+  text-align: center;
+  margin-top: 40px;
+  font-style: italic;
+}
+
+.command-list::-webkit-scrollbar {
+  width: 6px;
+}
+.command-list::-webkit-scrollbar-thumb {
+  background: #00ffff33;
+  border-radius: 6px;
+}
